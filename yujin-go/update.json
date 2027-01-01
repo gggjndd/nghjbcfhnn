@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.4.1",
+  "versionCode": 25,
+  "versionName": "0.4.2",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "7021e87afef9e29e13cff127c6c41a1ab2689a4d9eaafcfd3d460746585ab1d3",
-  "size": 771886,
-  "notes": "全界面分组重排：设置页五组卡片（模型连接/生成参数/精灵与外观/数据与更新/诊断折叠，预设与测试连接突出、多模型折叠）；模块中心常用分类在前横滑切换；技能市场内置/自定义/插件分组、导入导出折叠；会话抽屉新建置顶；审批卡与更新弹窗层级强化；Agent计划卡加进度条；附件卡类型徽标与预览折叠。功能不丢、自动保存保留。"
+  "sha256": "f11f7b920ef83ecd5938c355129f1089b9c36bec2fc81ff29f9325e88c0ef10c",
+  "size": 771889,
+  "notes": "输入区重做：只留「+」按钮、输入框、发送；附件/拍照/语音/Agent开关收进「+」展开菜单（四格图标+文字），Agent开启时输入框旁显示小徽标，停止按钮只在生成时出现，点菜单外或返回键收起。含0.4.1全界面分组重排。"
 }
