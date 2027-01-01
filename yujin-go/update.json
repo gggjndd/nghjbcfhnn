@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.2",
+  "versionCode": 19,
+  "versionName": "0.3.3",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "563770c36250426c462687565a8ae6967bad03d5ee24d9f78b38d75630b88911",
-  "size": 620135,
-  "notes": "应用图标替换为萧炎炎帝（黑长直、额间火焰印记、异火环绕，人脸居中安全区内，圆形裁切不切脸）；宠物精灵换成人动漫版美杜莎女王（全身修长，状态条在下方）。同签名覆盖安装，设置和历史保留。"
+  "sha256": "64ba79c83af096cc1cd15b77dc4165138151b1c3c8872ae0fc2ecffdd44f438d",
+  "size": 538212,
+  "notes": "应用图标与宠物精灵统一为美杜莎女王：图标黑长直红瞳尖耳金色额饰、人脸居中安全区圆形裁切不切脸；精灵为成人动漫版全身、状态条在下方。同签名覆盖安装，设置和历史保留。"
 }
