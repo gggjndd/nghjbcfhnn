@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.1",
+  "versionCode": 12,
+  "versionName": "0.2.2",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "0b276fe31c86295696608625f7242da7d48453b28534b26cde2ee0294fd29e7a",
-  "size": 271912,
-  "notes": "仓库备份：自定义技能、角色卡、插件开关与主题可备份到公开仓库并恢复；绝不上传 API Key、对话与令牌。"
+  "sha256": "0ee655b31b51eb364a333d309dfbbafecd4ac8aa43ed0404df15ec338c3fea6c",
+  "size": 280107,
+  "notes": "文件格式全放开：附件选择器所有文件可见可选；文本/代码全家桶、docx/xlsx/pptx、pdf 基础提取、zip 目录与文本预览、图片预览；不支持的格式也显示说明。修复顶部栏溢出：设置齿轮窄屏常驻可见，设置页顶部与模块中心都有版本更新入口。仓库备份（仅技能/角色卡）继续可用。"
 }
