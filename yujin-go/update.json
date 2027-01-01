@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.2",
+  "versionCode": 26,
+  "versionName": "0.4.3",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "f11f7b920ef83ecd5938c355129f1089b9c36bec2fc81ff29f9325e88c0ef10c",
-  "size": 771889,
-  "notes": "输入区重做：只留「+」按钮、输入框、发送；附件/拍照/语音/Agent开关收进「+」展开菜单（四格图标+文字），Agent开启时输入框旁显示小徽标，停止按钮只在生成时出现，点菜单外或返回键收起。含0.4.1全界面分组重排。"
+  "sha256": "a72ede2251de29029009e810807daf46f894c59b91d9ea6a71b8a918306856cc",
+  "size": 771886,
+  "notes": "修两张截图六处：附件预览限高内部滚动且不再只截300字；键盘弹出精灵自动上移缩小避让、状态条不被切；顶部模型名与上下文徽标完整显示；用户气泡右对齐、头像贴气泡；附件卡限高在页面内滚动定位不被状态栏切；思考中气泡紧凑。代码块/表格/思考与错误详情滚动一并修。"
 }
