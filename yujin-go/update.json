@@ -1,0 +1,8 @@
+{
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
+  "sha256": "bbde2ef7062283b1c308b3d7c9a0526116eb3fd9008e44eb2ce60fb7e045febf",
+  "size": 218667,
+  "notes": "加入应用内一键更新：启动自动检查，点立即更新下载校验后覆盖安装。"
+}
