@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
+  "versionCode": 9,
+  "versionName": "0.1.8",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "be4b1e94b91432921222353107560d6c49dc3a9c715744ccee5202c91c23ee74",
-  "size": 218667,
-  "notes": "修复 history 变量与浏览器冲突导致发送无反应、没有上下文的问题。"
+  "sha256": "becbd94ca343ba146c3d99511e548315e07f7833649cc492bc7a9ddcf934cfe9",
+  "size": 243243,
+  "notes": "流式输出、多会话、Markdown、技能市场与插件、文件附件修改并保存为新文件。"
 }
