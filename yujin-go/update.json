@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
+  "versionCode": 8,
+  "versionName": "0.1.7",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "bbde2ef7062283b1c308b3d7c9a0526116eb3fd9008e44eb2ce60fb7e045febf",
+  "sha256": "be4b1e94b91432921222353107560d6c49dc3a9c715744ccee5202c91c23ee74",
   "size": 218667,
-  "notes": "加入应用内一键更新：启动自动检查，点立即更新下载校验后覆盖安装。"
+  "notes": "修复 history 变量与浏览器冲突导致发送无反应、没有上下文的问题。"
 }
