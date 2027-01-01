@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.2.2",
+  "versionCode": 13,
+  "versionName": "0.2.3",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "0ee655b31b51eb364a333d309dfbbafecd4ac8aa43ed0404df15ec338c3fea6c",
+  "sha256": "700afad249a3c7e5917db17e0cf0fce330f70903e7c35030765d7d2f7600835e",
   "size": 280107,
-  "notes": "文件格式全放开：附件选择器所有文件可见可选；文本/代码全家桶、docx/xlsx/pptx、pdf 基础提取、zip 目录与文本预览、图片预览；不支持的格式也显示说明。修复顶部栏溢出：设置齿轮窄屏常驻可见，设置页顶部与模块中心都有版本更新入口。仓库备份（仅技能/角色卡）继续可用。"
+  "notes": "设置全自动保存：Key/地址/模型/提示词/温度/上下文/流式输入即保存，测试连接成功自动保存，失败也不丢已填内容；去掉保存/取消按钮，改为「完成」关闭，预设点选即保存。"
 }
