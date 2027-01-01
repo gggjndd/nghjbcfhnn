@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "0.3.6",
+  "versionCode": 23,
+  "versionName": "0.4.0",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "5a8ee8600580dc3d2fd4d6d40e1bbc3f2626b6444f6f82ea892e7607f2eb8245",
+  "sha256": "2957916e4396ddab90c1bc4f0879db5e2a0ea168b13d1a52653724cc4a746465",
   "size": 767792,
-  "notes": "修截图五处：流式首字45秒无响应自动重试一次（普通模式降级）、连接时精灵显示已等待秒数、超时/失败错误气泡折叠详情并带一键重试按钮；toast限宽换行不再压输入框；消息区右侧预留精灵宽度气泡不被遮；上下文徽标新会话显示「新会话」、有内容显示「上下文 N条」（开场白不计入）。"
+  "notes": "界面全面打磨：触控区放大、对比度提亮、玻璃质感与圆角间距统一、页面切换动画、空状态与骨架样式、长列表滚动优化、键盘顶起适配、发送防抖、窄屏防溢出、减少动态偏好支持。"
 }
