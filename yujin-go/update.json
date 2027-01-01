@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.3",
+  "versionCode": 20,
+  "versionName": "0.3.4",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "64ba79c83af096cc1cd15b77dc4165138151b1c3c8872ae0fc2ecffdd44f438d",
-  "size": 538212,
-  "notes": "应用图标与宠物精灵统一为美杜莎女王：图标黑长直红瞳尖耳金色额饰、人脸居中安全区圆形裁切不切脸；精灵为成人动漫版全身、状态条在下方。同签名覆盖安装，设置和历史保留。"
+  "sha256": "c6edc5b0f9c86dfd81653feca772d3aaa05501f0158f6487ecd462a5e1859c98",
+  "size": 546407,
+  "notes": "APK/AAB/JAR/DEX 静态解析：条目清单、Manifest 包名/版本/权限/组件、assets 文本、dex 字符串抽样、签名文件与大小构成，附件卡显示包名版本；未知二进制抽样可读字符串；精灵默认右下、顶部旧位置自动修正。"
 }
