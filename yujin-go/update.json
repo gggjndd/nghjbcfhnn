@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.0",
+  "versionCode": 11,
+  "versionName": "0.2.1",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "8d030a0b4976e5ce8f2e7ece9715eaa42cecf2b7ca5fc84d434ffc6fa3f11518",
-  "size": 263722,
-  "notes": "模块中心：主机管理、连接器/MCP、分享卡与导出回放、语音输入与朗读、交互卡片、定时任务、工作区、角色卡、子代理、主题与精简模式。"
+  "sha256": "0b276fe31c86295696608625f7242da7d48453b28534b26cde2ee0294fd29e7a",
+  "size": 271912,
+  "notes": "仓库备份：自定义技能、角色卡、插件开关与主题可备份到公开仓库并恢复；绝不上传 API Key、对话与令牌。"
 }

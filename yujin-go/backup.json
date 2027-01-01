@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "exportedAt": "2027-01-01T07:31:35.000Z",
+  "appVersion": "0.2.1",
+  "customSkills": [],
+  "customRoles": [],
+  "pluginState": {
+    "webHint": false,
+    "longMode": false,
+    "codeMode": false,
+    "tableMode": false,
+    "conciseMode": false,
+    "stepMode": false
+  },
+  "theme": "teal"
+}
