@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.4.3",
+  "versionCode": 27,
+  "versionName": "0.4.4",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "a72ede2251de29029009e810807daf46f894c59b91d9ea6a71b8a918306856cc",
-  "size": 771886,
-  "notes": "修两张截图六处：附件预览限高内部滚动且不再只截300字；键盘弹出精灵自动上移缩小避让、状态条不被切；顶部模型名与上下文徽标完整显示；用户气泡右对齐、头像贴气泡；附件卡限高在页面内滚动定位不被状态栏切；思考中气泡紧凑。代码块/表格/思考与错误详情滚动一并修。"
+  "sha256": "8b783f080671d078f4e9ea1fd90b8cc0698e61b31187cab634a69c27f7d67507",
+  "size": 771889,
+  "notes": "0.4.4 气泡对齐真修：用户消息长短都整行贴右、头像贴气泡右侧同行，助手左对齐；精灵预留改底部避让，不再挤窄消息区。"
 }
