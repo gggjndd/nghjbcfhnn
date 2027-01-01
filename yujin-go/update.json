@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.4.4",
+  "versionCode": 28,
+  "versionName": "0.4.5",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "8b783f080671d078f4e9ea1fd90b8cc0698e61b31187cab634a69c27f7d67507",
-  "size": 771889,
-  "notes": "0.4.4 气泡对齐真修：用户消息长短都整行贴右、头像贴气泡右侧同行，助手左对齐；精灵预留改底部避让，不再挤窄消息区。"
+  "sha256": "22338185d7ba21d00d920133061f2e11a4c46e5e7872b008c4bbe0a1b343548d",
+  "size": 771886,
+  "notes": "0.4.5 气泡对齐真修（长短用户气泡整行贴右、头像贴右侧，精灵只底部避让）+ 顶部功能收进会话底部工具条（会话/新建/技能/模块/设置在输入栏上方，顶部只留标题/模型/上下文徽标，键盘弹出工具条压缩避让）。"
 }
