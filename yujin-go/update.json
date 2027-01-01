@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.0",
+  "versionCode": 24,
+  "versionName": "0.4.1",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "2957916e4396ddab90c1bc4f0879db5e2a0ea168b13d1a52653724cc4a746465",
-  "size": 767792,
-  "notes": "界面全面打磨：触控区放大、对比度提亮、玻璃质感与圆角间距统一、页面切换动画、空状态与骨架样式、长列表滚动优化、键盘顶起适配、发送防抖、窄屏防溢出、减少动态偏好支持。"
+  "sha256": "7021e87afef9e29e13cff127c6c41a1ab2689a4d9eaafcfd3d460746585ab1d3",
+  "size": 771886,
+  "notes": "全界面分组重排：设置页五组卡片（模型连接/生成参数/精灵与外观/数据与更新/诊断折叠，预设与测试连接突出、多模型折叠）；模块中心常用分类在前横滑切换；技能市场内置/自定义/插件分组、导入导出折叠；会话抽屉新建置顶；审批卡与更新弹窗层级强化；Agent计划卡加进度条；附件卡类型徽标与预览折叠。功能不丢、自动保存保留。"
 }
