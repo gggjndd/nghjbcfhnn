@@ -2,7 +2,7 @@
   "versionCode": 21,
   "versionName": "0.3.5",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "be3f79cc46109be11e32c48ba245219de22bf40445c6512d56ab78e0717a82f4",
-  "size": 763695,
-  "notes": "逆向分析技能（方法论、证据等级、只分析有权处理的文件）+ APK/DEX 深解析（类名/方法名、URL/域名/IP、敏感 API 线索、native so 导出、加固/混淆特征、证书与签名块），附件 APK 一键启用逆向技能；精灵保持成人美杜莎女王，按工作状态自动切换姿态（待机/思考/干活/完成）。"
+  "sha256": "38f18fe0ba90483609a94aadb0bc76a2f2073e71e32c869330c1629c7b075c1c",
+  "size": 767791,
+  "notes": "逆向分析技能（方法论、证据等级、只分析有权处理的文件）+ APK/DEX 深解析（类名/方法名、URL/域名/IP、敏感 API 线索、native so 导出、加固/混淆特征、证书与签名块），附件 APK 一键启用逆向技能；精灵保持成人美杜莎女王，按工作状态自动切换姿态（待机/思考/干活/完成）；新增 Agent 模式：输入区开关，先出计划清单卡逐步打勾，再自主多步调用工具（步数上限可调默认15），真实操作仍过审批，可随时停止，失败换方案重试，任务记录存本机。"
 }
