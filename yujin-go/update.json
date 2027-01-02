@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "0.4.5",
+  "versionCode": 29,
+  "versionName": "0.4.6",
   "apkUrl": "https://raw.githubusercontent.com/gggjndd/nghjbcfhnn/main/yujin-go/YujinGo.apk.b64",
-  "sha256": "22338185d7ba21d00d920133061f2e11a4c46e5e7872b008c4bbe0a1b343548d",
-  "size": 771886,
-  "notes": "0.4.5 气泡对齐真修（长短用户气泡整行贴右、头像贴右侧，精灵只底部避让）+ 顶部功能收进会话底部工具条（会话/新建/技能/模块/设置在输入栏上方，顶部只留标题/模型/上下文徽标，键盘弹出工具条压缩避让）。"
+  "sha256": "8cc882129b1d217d675a073642881322ace0aa00012116fb4523bfb99e8de8e0",
+  "size": 771888,
+  "notes": "0.4.6 更新检查与下载改 4 条线路并行竞速（GitHub/jsDelivr/gh-proxy/ghproxy 同时试，哪条先通哪条算，不再串行干等一分多钟），检查与下载时显示正在试哪条线路，全部失败逐条说明。"
 }
